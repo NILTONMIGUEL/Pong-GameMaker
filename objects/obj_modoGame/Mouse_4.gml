@@ -1,0 +1,1 @@
+global.modo_duol = !global.modo_duol;
